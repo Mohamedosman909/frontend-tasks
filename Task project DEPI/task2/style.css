@@ -1,0 +1,121 @@
+.top-header {
+  width: 700px;
+  margin: 30px auto 10px;   
+  text-align: center;       
+}
+
+.top-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.top-divider {
+  border: none;
+  border-top: 2px solid #ddd;  
+}
+.recipes-card{
+    background-color: white;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px auto;
+    width: 680px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: 550px;
+    color:#333333;
+    height: 226.5px;
+}
+.recipe-meta-area{
+  border-top: 1px solid var(--color-charcoal-10); 
+  padding-top: 1.6rem; 
+  text-align: center;
+  margin-top: -7%;
+  margin-left: -28%;
+  margin-bottom: 3%;
+}
+.IngredientsChecklistcard{
+    text-align: center;
+    margin: 10px auto;
+
+}
+.checklist {
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;              
+  font-size: 18px;
+  text-align: center;
+  margin-left:590px;
+  margin-bottom: 2%;
+}
+.checklist label {
+  display: flex;
+  align-items: center;   
+  gap: 8px;              
+}
+.notes {
+  width: 700px;          
+  height: 120px;      
+  margin: 15px auto;     
+  display: block;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 10px;  
+  border: 1px solid #ccc;
+  background: #f9f9f9;   
+  resize: none;    
+  margin-bottom: 3%;      
+}
+.grocery-box {
+  background: #f2f2f2;      
+  padding: 20px;
+  border-radius: 10px;     
+  width: 700px;
+  margin: 20px auto;        
+}
+
+.grocery-box ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 18px;
+}
+
+.grocery-box li {
+  margin: 10px 0;
+}
+.section-title {
+  width: 700px;       
+  margin: 30px auto 10px;  
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-left:15%;
+  margin-top:-10px;
+}
+.footer {
+  text-align: center;  
+  margin-top: 40px;
+  font-size: 14px;
+  color: #666;
+}
+
+.divider {
+  width: 700px;         
+  margin: 40px auto 20px;
+  border: none;
+  border-top: 1px solid #bbb;
+}
+
+.footer a {
+  color: #666;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}.section-divider {
+  width: 700px;           
+  margin: 25px auto;      
+  border: none;
+  border-top: 1px solid #bbb;
+
+}
